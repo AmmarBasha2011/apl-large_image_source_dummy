@@ -1,0 +1,20 @@
+{
+  "name": "large_image_source_dummy",
+  "package": "large-image-source-dummy",
+  "version": "1.0.0",
+  "title": "مكتبة large_image_source_dummy — مكتبة large_image_source_dummy للغة APL للغة APL",
+  "description": "مكتبة large_image_source_dummy للغة APL. كلمات عربية للغة APL تلف حزمة large_image_source_dummy.",
+  "entry": "large_image_source_dummy_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "large-image-source-dummy"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "large_image_source_dummy"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-large_image_source_dummy"
+}
