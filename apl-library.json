@@ -2,7 +2,7 @@
   "name": "large_image_source_dummy",
   "package": "large-image-source-dummy",
   "version": "1.0.0",
-  "title": "مكتبة large_image_source_dummy — مكتبة large_image_source_dummy للغة APL للغة APL",
+  "title": "مكتبة large_image_source_dummy للغة APL",
   "description": "مكتبة large_image_source_dummy للغة APL. كلمات عربية للغة APL تلف حزمة large_image_source_dummy.",
   "entry": "large_image_source_dummy_funcs.py",
   "license": "PSF-2.0",
