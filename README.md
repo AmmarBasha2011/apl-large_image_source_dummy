@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة large_image_source_dummy للغة APL
 
 مكتبة large_image_source_dummy للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `large_image_source_dummy`.
